@@ -116,9 +116,9 @@ class Tree:
 tree = Tree()
 
 while True:
-    print("\n==============================")
+    print("")
     print(" BIBLIOTECA DE JOGOS ")
-    print("==============================")
+    print("")
     print("1 - Adicionar jogo")
     print("2 - Remover jogo")
     print("3 - Buscar jogo")
